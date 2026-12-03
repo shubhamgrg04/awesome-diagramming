@@ -61,6 +61,9 @@ Others - [Miro](https://miro.com/), [Gliffy](https://www.gliffy.com/), [Inkscape
 - [Diagrams](https://diagrams.mingrammer.com/) (Free, Open Source, Ease of use - Easy, Visual Appearance - Modern).  
 Examples - [Link](https://diagrams.mingrammer.com/docs/getting-started/examples)
 
+- [wirepulse](https://github.com/Rynia/wirepulse) (Free, Open Source, Diagram as code, Ease of use - Easy, Visual Appearance - Modern animated SVG).
+  Live Studio - [Link](https://rynia.github.io/wirepulse/)
+
 - [Terrastruct](https://terrastruct.com/) (Paid, Closed Source, Ease of use - Easy, Visual Appearance - Modern)  
 Examples - [Link](https://terrastruct.com/examples/1/)
 
