@@ -70,6 +70,9 @@ Examples - [Link](https://s.icepanel.io/vmHvBHr4BeMEOa/iyAG)
 - [Lucidscale](https://lucidscale.com/) (Paid, Closed Source, Ease of use - Intermediate, Visual Appearance - Modern).  
 Examples - [Link](https://lucidscale.com/tutorial)
 
+- [Quantangle](https://quantangle.ai) (Freemium, Closed Source, Ease of use - Easy, Visual Appearance - Modern)  
+Reads code and IaC (Terraform, Docker Compose, Kubernetes) into animated architecture diagrams; exports Mermaid, draw.io, PlantUML, SVG. Examples - [Link](https://quantangle.ai/diagrams)
+
 Others - [Ilograph](https://www.ilograph.com/), [Omnigraffle](https://sequencediagram.org/), [Cloudcraft](https://www.cloudcraft.co/), [CloudSkew](https://www.cloudskew.com/)
 
 
