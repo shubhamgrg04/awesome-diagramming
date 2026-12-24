@@ -69,7 +69,8 @@ Examples - [Link](https://s.icepanel.io/vmHvBHr4BeMEOa/iyAG)
 
 - [Lucidscale](https://lucidscale.com/) (Paid, Closed Source, Ease of use - Intermediate, Visual Appearance - Modern).  
 Examples - [Link](https://lucidscale.com/tutorial)
-
+- [GitGraph](https://github.com/shauryamj07/gitgraph) (Free, Open Source, Ease of use - Easy, Visual Appearance - Modern). Turn any GitHub repo, local folder, or branch diff into an interactive architecture diagram with live Mermaid v13 and Shiki code inspection.  
+Examples - [Link](https://gitgraph-studio.vercel.app)
 Others - [Ilograph](https://www.ilograph.com/), [Omnigraffle](https://sequencediagram.org/), [Cloudcraft](https://www.cloudcraft.co/), [CloudSkew](https://www.cloudskew.com/)
 
 
