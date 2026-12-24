@@ -70,6 +70,10 @@ Examples - [Link](https://s.icepanel.io/vmHvBHr4BeMEOa/iyAG)
 - [Lucidscale](https://lucidscale.com/) (Paid, Closed Source, Ease of use - Intermediate, Visual Appearance - Modern).  
 Examples - [Link](https://lucidscale.com/tutorial)
 
+- [InfraLoom](https://infraloom.vercel.app/) (Free, [Open Source](https://github.com/anuragstpl/infraloom), Hand drawn, Ease of use - Easy, Visual Appearance - Modern).  
+Examples - [Link](https://github.com/anuragstpl/infraloom/tree/main/docs)
+    > `InfraLoom` is a desktop editor for Azure and AWS diagrams that can compare a drawing with a live cloud account
+
 Others - [Ilograph](https://www.ilograph.com/), [Omnigraffle](https://sequencediagram.org/), [Cloudcraft](https://www.cloudcraft.co/), [CloudSkew](https://www.cloudskew.com/)
 
 
